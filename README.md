@@ -1,7 +1,6 @@
 
 HIII, this macropad is fully self/custom made. It has 6 keys and uses a Seeed XIAO RP2040 for software it uses QMK.
 
-
 How to flash: just put .uf2 file in the microcontroller file (drag and drop).
 In the current compiled code it says: 
 
@@ -18,6 +17,8 @@ key 5: 5
 key 6: 6
 
 so it can write macros as well but be careful your keyboards language setting can break some words.
+
+Here is the demo video = https://youtu.be/j8F_YfUGaS0
 
 
 parts for the pcb are 6 through-hole 1N4148 Diodes, 6 MX-Style switches, 1 Seeed XIAO RP2040 and for the case you can use 4x M3x16mm screws, 4x M3x5mx4mm heatset inserts and the case would be 3d printed. (i didn't build the case for this example)
