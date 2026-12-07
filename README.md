@@ -2,8 +2,12 @@
 HIII, this macropad is fully self/custom made. It has 6 keys and uses a Seeed XIAO RP2040 for software it uses QMK.
 It doesn't have keycaps but i think it's fine.
 
-How to flash: just put .uf2 file in the microcontroller file (drag and drop).
+# HOW TO FLASH
+
+just put .uf2 file in the microcontroller file (drag and drop).
 In the current compiled code it says: 
+
+# KEY USES
 
 key 1: 1
 
@@ -21,8 +25,19 @@ so it can write macros as well but be careful your keyboards language setting ca
 
 Here is the demo video = https://youtu.be/j8F_YfUGaS0
 
+# BOM
 
-parts for the pcb are 6 through-hole 1N4148 Diodes, 6 MX-Style switches, 1 Seeed XIAO RP2040 and for the case you can use 4x M3x16mm screws, 4x M3x5mx4mm heatset inserts and the case would be 3d printed. (i didn't build the case for this example)
+| Part | Note |
+|---|---|
+| 1N4148 Diodes (6x) | Through-hole, approximately 4–6 TL |
+| MX-Style Switches (6x) | Any MX-compatible mechanical keyboard switch, approximately 15–40 TL each |
+| Seeed XIAO RP2040 (1x) | Microcontroller board, approximately 350–535 TL |
+| M3x16mm Screws (4x) | Any compatible M3 screws, approximately 15–25 TL total |
+| M3x5mmx4mm Heat Set Inserts (4x) | Brass threaded inserts for 3D-printed parts, approximately 15–30 TL |
+| PLA Filament | Any PLA filament |
+| 3D Printer | Any 3D printer with a build volume large enough for the case |
+
+# PICTURES
 
 <img width="452" height="248" alt="Screenshot 2026-03-28 161954" src="https://github.com/user-attachments/assets/09f9ac65-d8ba-48e3-8d3d-c49c3bd23eb1" />
 <img width="586" height="584" alt="Screenshot 2026-03-28 162011" src="https://github.com/user-attachments/assets/506276cf-5446-449a-a19f-2168ad4a9db8" />
