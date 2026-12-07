@@ -27,15 +27,15 @@ Here is the demo video = https://youtu.be/j8F_YfUGaS0
 
 # BOM
 
-| Part | Note |
-|---|---|
-| 1N4148 Diodes (6x) | Through-hole, approximately 4–6 TL |
-| MX-Style Switches (6x) | Any MX-compatible mechanical keyboard switch, approximately 15–40 TL each |
-| Seeed XIAO RP2040 (1x) | Microcontroller board, approximately 350–535 TL |
-| M3x16mm Screws (4x) | Any compatible M3 screws, approximately 15–25 TL total |
-| M3x5mmx4mm Heat Set Inserts (4x) | Brass threaded inserts for 3D-printed parts, approximately 15–30 TL |
-| PLA Filament | Any PLA filament |
-| 3D Printer | Any 3D printer with a build volume large enough for the case |
+| Part | Note | Price | Link |
+|---|---|---|---|
+| 1N4148 Diodes (6x) | Through-hole| approximately 60 TL| https://www.robotistan.com/1n4148-100v-450ma-aksiyel-tipli-hizli-diyot |
+| MX-Style Switches (6x) | Any MX-compatible mechanical keyboard switch| approximately 72 TL for 6 switches | https://www.robo90.com/mekanik-klavye-switch-mavi-outemu |
+| Seeed XIAO RP2040 (1x) | Microcontroller board| approximately 350–535 TL | https://www.robotistan.com/seeed-studio-xiao-rp2040-gelistirmekarti |
+| M3x16mm Screws (4x) | Any compatible M3 screws| approximately 15–25 TL total | https://www.robo90.com/m3x16mm-hexagonal-alyan-basli-vida-1-adet |
+| M3x5mmx4mm Heat Set Inserts (4x) | Brass threaded inserts for 3D-printed parts | approximately 15–30 TL | couldn't find online in my country buy it from a hardware store|
+| PLA Filament | Any PLA filament | 40 grams, depends on the filament you choose | depends on the filament you choose |
+
 
 # PICTURES
 
